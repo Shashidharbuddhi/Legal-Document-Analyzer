@@ -1,0 +1,50 @@
+[
+  {
+    "text": "The Customer shall indemnify and hold harmless the Provider from any third-party claims arising from Customer data.",
+    "label": "Indemnity"
+  },
+  {
+    "text": "Each party agrees to defend and indemnify the other party against all losses, costs, and liabilities caused by its negligence.",
+    "label": "Indemnity"
+  },
+  {
+    "text": "Either party may terminate this Agreement for cause upon thirty days written notice if the breach remains uncured.",
+    "label": "Termination"
+  },
+  {
+    "text": "The Company may terminate the subscription for convenience with ten days prior notice.",
+    "label": "Termination"
+  },
+  {
+    "text": "In no event shall either party's liability exceed the fees paid under this Agreement during the previous twelve months.",
+    "label": "Liability"
+  },
+  {
+    "text": "Neither party will be liable for consequential damages, special damages, or indirect damages arising from performance of the services.",
+    "label": "Liability"
+  },
+  {
+    "text": "All confidential and proprietary information disclosed under this Agreement shall remain strictly confidential.",
+    "label": "Confidentiality"
+  },
+  {
+    "text": "The receiving party shall not disclose any non-disclosure materials except to employees with a need to know.",
+    "label": "Confidentiality"
+  },
+  {
+    "text": "This Agreement shall be governed by the laws of California, and the parties consent to exclusive jurisdiction in San Francisco County.",
+    "label": "Governing Law"
+  },
+  {
+    "text": "Any dispute resolution proceeding shall be brought in the courts of Delhi, which shall serve as the sole venue for this contract.",
+    "label": "Governing Law"
+  },
+  {
+    "text": "Customer shall pay each invoice within Net 30 days, and late payment charges may apply to overdue fees.",
+    "label": "Payment Terms"
+  },
+  {
+    "text": "The pricing schedule requires payment terms of fifteen days from invoice date, after which a late payment fee will be added.",
+    "label": "Payment Terms"
+  }
+]

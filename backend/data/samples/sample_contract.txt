@@ -1,0 +1,16 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement is entered into on January 15, 2026 between Acme Analytics Inc and Northwind Labs LLC.
+
+Confidentiality. Each party shall keep confidential all proprietary information received from the other party and shall not disclose such information except as required to perform under this Agreement.
+
+Payment Terms. Customer shall pay all undisputed invoices within Net 30 days of receipt. Late payments may incur interest at 1.5% per month.
+
+Termination. Either party may terminate this Agreement for material breach if the breach remains uncured for 30 days after written notice. Provider may terminate the Agreement at its sole discretion for convenience on 10 days notice.
+
+Limitation of Liability. Except for confidentiality breaches and indemnification obligations, each party's liability shall not exceed the fees paid in the preceding twelve months. In no event shall either party be liable for consequential damages.
+
+Indemnity. Customer shall indemnify and hold harmless Provider against any and all third-party claims arising out of Customer data or misuse of the services.
+
+Governing Law. This Agreement shall be governed by the laws of the State of New York, and the parties consent to exclusive jurisdiction in New York County.
+
